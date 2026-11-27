@@ -1,0 +1,9 @@
+{
+  "name": "sira-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tools/*.test.mjs"
+  }
+}
